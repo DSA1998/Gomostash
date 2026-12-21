@@ -1,0 +1,2 @@
+# Gomostash
+Standard Gomoku engine
