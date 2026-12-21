@@ -45,3 +45,5 @@ Install GCC from MSYS2 (UCRT64), then run `powershell -File build.ps1`. Both bui
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
+
+<sub>supported by Claude
